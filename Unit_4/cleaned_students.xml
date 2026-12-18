@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ETLReport threshold="75.0" status="Active">
+  <BranchSummaries>
+    <Branch name="AI-DS">
+      <Count>4</Count>
+      <Mean>82.38</Mean>
+      <Min>69.0</Min>
+      <Max>94.0</Max>
+    </Branch>
+    <Branch name="CSE">
+      <Count>4</Count>
+      <Mean>83.75</Mean>
+      <Min>72.0</Min>
+      <Max>92.5</Max>
+    </Branch>
+    <Branch name="ECE">
+      <Count>4</Count>
+      <Mean>75.62</Mean>
+      <Min>67.5</Min>
+      <Max>84.5</Max>
+    </Branch>
+  </BranchSummaries>
+  <QualifiedStudents count="8">
+    <Student id="STU101">
+      <Name>Abhishek Singh</Name>
+      <Branch>CSE</Branch>
+      <Score>92.5</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="STU102">
+      <Name>Priya Sharma</Name>
+      <Branch>AI-DS</Branch>
+      <Score>88.0</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="STU104">
+      <Name>Ananya Iyer</Name>
+      <Branch>CSE</Branch>
+      <Score>81.0</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="STU105">
+      <Name>Kabir Nair</Name>
+      <Branch>ECE</Branch>
+      <Score>76.5</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="STU106">
+      <Name>Meera Patel</Name>
+      <Branch>AI-DS</Branch>
+      <Score>94.0</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="STU108">
+      <Name>Neha Kulkarni</Name>
+      <Branch>ECE</Branch>
+      <Score>84.5</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="STU110">
+      <Name>Divya Menon</Name>
+      <Branch>CSE</Branch>
+      <Score>89.5</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="STU111">
+      <Name>Harsh Vardhan</Name>
+      <Branch>AI-DS</Branch>
+      <Score>78.5</Score>
+      <Status>Active</Status>
+    </Student>
+  </QualifiedStudents>
+</ETLReport>

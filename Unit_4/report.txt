@@ -1,0 +1,23 @@
+================================================================
+         SERVER LOG ANALYZER - SUMMARY REPORT (Q4.1)
+================================================================
+Source Log File   : server.log
+Generated At      : 2026-12-18 23:50:06
+----------------------------------------------------------------
+1. FILE VOLUME METRICS
+   Total Lines      : 24
+   Total Words      : 242
+   Total Characters : 1912
+
+2. SEVERITY LEVEL BREAKDOWN
+   INFO             : 14
+   WARNING          : 6
+   ERROR            : 4
+
+3. TOP 5 MOST FREQUENT MESSAGE WORDS
+   #1. service            -> 10 occurrences
+   #2. database           -> 8 occurrences
+   #3. request            -> 7 occurrences
+   #4. by                 -> 5 occurrences
+   #5. on                 -> 4 occurrences
+================================================================
